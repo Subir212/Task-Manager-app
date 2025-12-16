@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Task Manager</title>
+</head>
+
+<body>
+    <!-- Main application container -->
+    <div class="app-container">
+
+        <!-- Header with app title -->
+        <header class="header">
+            <h1>Task Manager</h1>
+        </header>
+
+        <!-- Input section for adding new tasks -->
+        <section class="input-section">
+            <div class="input-group">
+                <input type="text" class="task-input" placeholder="Enter a new task..." aria-label="New task input">
+                <button class="add-btn" aria-label="Add task">Add Task</button>
+            </div>
+        </section>
+
+        <!-- Task list section displaying all tasks -->
+        <section class="task-list-section">
+            <ul class="task-list">
+                <!-- Example task item - pending -->
+                <li class="task-item">
+                    <input type="checkbox" class="task-checkbox" aria-label="Mark task as complete">
+                    <span class="task-text">Complete project documentation</span>
+                    <button class="delete-btn" aria-label="Delete task">Delete</button>
+                </li>
+
+                <!-- Example task item - completed -->
+                <li class="task-item completed">
+                    <input type="checkbox" class="task-checkbox" checked aria-label="Mark task as incomplete">
+                    <span class="task-text">Review code changes</span>
+                    <button class="delete-btn" aria-label="Delete task">Delete</button>
+                </li>
+
+                <!-- Example task item - pending -->
+                <li class="task-item">
+                    <input type="checkbox" class="task-checkbox" aria-label="Mark task as complete">
+                    <span class="task-text">Update README file</span>
+                    <button class="delete-btn" aria-label="Delete task">Delete</button>
+                </li>
+
+                <!-- Empty state (hidden when tasks exist) -->
+                <!-- Uncomment below and remove example tasks to show empty state -->
+                <!--
+                <div class="empty-state">
+                    <p>No tasks yet!</p>
+                    <small>Add a task above to get started</small>
+                </div>
+                -->
+            </ul>
+        </section>
+
+        <!-- Footer with task statistics -->
+        <footer class="footer">
+            <div class="stat">
+                <div class="stat-label">Total Tasks</div>
+                <div class="stat-value">3</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Completed</div>
+                <div class="stat-value">1</div>
+            </div>
+        </footer>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
